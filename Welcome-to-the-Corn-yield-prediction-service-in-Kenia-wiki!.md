@@ -1,5 +1,3 @@
-Welcome to the Corn yield prediction service in Kenia wiki!
-
 Here you will learn how to run the project 
 
 ## How to run the project.
