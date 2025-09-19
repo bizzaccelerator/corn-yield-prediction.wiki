@@ -1,4 +1,4 @@
-- [Welcome!](Welcome-to-the-Corn-yield-prediction-service-in-Kenia-wiki!)
+- [Welcome!](Home)
 - [0. Pre‐requisites](0_Pre‐requisites)
 - [1. Infraestructure deployment](1_Instructions-for-infraestructure-deployment)
 - [Usage](Usage)
