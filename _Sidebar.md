@@ -1,4 +1,4 @@
-- [Welcome!]('Welcome to the Corn yield prediction service in Kenia wiki!')
+- [Welcome!](Home)
 - [Pre‐requisites](0_Pre‐requisites)
 - [Installation](Installation)
 - [Usage](Usage)
