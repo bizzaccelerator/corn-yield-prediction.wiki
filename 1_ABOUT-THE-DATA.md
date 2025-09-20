@@ -26,6 +26,9 @@
 | Age bracket   | Text        | Farmer age bands                  | 36-45         |             | 
 | Household size| Integer     | Number of persons within each sampled household   | 7         |             | 
 | Crop          | Text        | Crop name (corn)                  | corn          |             | 
+| Acreage       | Float       | Farm size under corn in acres     | 0.25          |             | 
+| Fertilizer amount| Integer  | Average amount of fertilizer used per acre in kilograms     | 50          |             | 
+| Laborers      | Integer     | Average number of persons providing labor during the corn farming season     | 3          |             | 
 | planting_date | Date        | Date of planting                  | 2024-04-15    | YYYY-MM-DD  | 
 | crop_type     | Categorical | Type of crop grown                | Corn          | Values: Corn, Wheat, Rice |
 | yield_kg      | Float       | Harvested yield in kilograms      | 254.7         | May contain missing values |
@@ -33,10 +36,6 @@
 
 
 
-Crop: Crop name (corn)
-Acreage: Farm size under corn in acres
-Fertilizer amount: Average amount of fertilizer used per acre in kilograms
-Laborers: Average number of persons providing labor during the corn farming season
 Yield: Average corn harvested per season in kilograms per acre
 Power source: Primary power source for the farm
 Water source: Main water source for corn production
