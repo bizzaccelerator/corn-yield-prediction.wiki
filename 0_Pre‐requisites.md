@@ -1,7 +1,7 @@
 # MLOps Project Prerequisites: Your Setup Checklist
 Before diving into your MLOps project, you'll need to complete three essential setup steps. This guide will walk you through each one to ensure you're ready for the journey ahead.
 
-## What You'll Need to Get Started
+### What You'll Need to Get Started
 To successfully launch your MLOps project, you must have these three components properly configured:
 
 I. Google Cloud Platform Foundation
@@ -11,7 +11,7 @@ Install Terraform to manage your cloud infrastructure as code, enabling consiste
 III. Google Cloud CLI Setup
 Install and configure the Google Cloud CLI (gcloud) to interact with GCP services directly from your command line.
 
-## Ready to Begin?
+### Ready to Begin?
 Follow the detailed instructions below for each prerequisite. Complete them in order, as each step builds upon the previous one. Once finished, you'll have a solid foundation for building robust MLOps pipelines on Google Cloud Platform.
 
 # I. GCP Account & Project Setup
