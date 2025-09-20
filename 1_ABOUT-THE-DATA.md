@@ -19,39 +19,28 @@
 
 |   Column Name |   Type      |              Description          | Example Value | Notes       | 
 | ------------- | ----------- | --------------------------------- | ------------- | ----------  | 
-| County        | Text        | One of the 47 administrative units in Kenya and represents the study county | TAITA TAVETA |  | 
-| farmer        | Text        | Anonymized-generated farmer code  | fmr_65        | Primary key | 
-| Education     | Text        | The highest education level attained by a farmer  | Certificate |  | 
-| Gender        | Text        | Farmer gender (binary)            | Male          |             | 
-| Age bracket   | Text        | Farmer age bands                  | 36-45         |             | 
+| County        | Categorical | One of the 47 administrative units in Kenya and represents the study county | TAITA TAVETA |  | 
+| farmer        | Categorical | Anonymized-generated farmer code  | fmr_65        | Primary key | 
+| Education     | Categorical | The highest education level attained by a farmer  | Certificate |  | 
+| Gender        | Categorical | Farmer gender (binary)            | Male          |             | 
+| Age bracket   | Categorical | Farmer age bands                  | 36-45         |             | 
 | Household size| Integer     | Number of persons within each sampled household   | 7         |             | 
-| Crop          | Text        | Crop name (corn)                  | corn          |             | 
+| Crop          | Categorical | Crop name (corn)                  | corn          |             | 
 | Acreage       | Float       | Farm size under corn in acres     | 0.25          |             | 
 | Fertilizer amount| Integer  | Average amount of fertilizer used per acre in kilograms     | 50          |             | 
 | Laborers      | Integer     | Average number of persons providing labor during the corn farming season     | 3          |             | 
 | Yield         | Integer     | Average corn harvested per season in kilograms per acre     | 540        | Target variable            | 
-| Power source  | Text        | Primary power source for the farm     | Manual      |             | 
-| Water source  | Text        | Main water source for corn production | Rain        |             | 
-| Main credit source  | Text        | Anonymized/generated farmer code | Credit groups   |             | 
+| Power source  | Categorical | Primary power source for the farm     | Manual      |             | 
+| Water source  | Categorical | Main water source for corn production | Rain        |             | 
+| Main credit source  | Categorical | Anonymized/generated farmer code | Credit groups   |             | 
 | Crop insurance  | Boolean        | Whether a farmer insures crop (binary) | No     |             | 
 | Farm records  | Boolean        | Whether a farmer keeps corn production records (binary) | Rain        |             | 
+| Main advisory source  | Categorical | Primary medium through which farmer receives agro-advisory | Radio  |             | 
+| Extension provider| Categorical | Primary agro-advisory and extension provider     | Private Provider         |             | 
+| Advisory format  | Categorical | Preferred format for receiving agro-advisory | Phone Calls |             | 
+| Advisory language  | Categorical | Preferred language for receiving agro-advisory | Vernacular |             | 
+| Latitude | Float       | Farm latitude      | -3.46         |      |
+| Longitude| Float       | Farm longitude | 38.35        |       |
 
 
-
-
-| planting_date | Date        | Date of planting                  | 2024-04-15    | YYYY-MM-DD  | 
-| crop_type     | Categorical | Type of crop grown                | Corn          | Values: Corn, Wheat, Rice |
-| yield_kg      | Float       | Harvested yield in kilograms      | 254.7         | May contain missing values |
-
-
-
-
-
-Farm records: Whether a farmer keeps corn production records (binary)
-Main advisory source: Primary medium through which farmer receives agro-advisory
-Extension provider: Primary agro-advisory and extension provider
-Advisory format: Preferred format for receiving agro-advisory
-Advisory language: Preferred language for receiving agro-advisory
-Latitude: Farm latitude
-Longitude: Farm longitude
 
