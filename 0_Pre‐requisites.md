@@ -1,4 +1,4 @@
-# GCP Account & Project Setup
+# I. GCP Account & Project Setup
 
 Set up a GCP account with billing enabled and create a dedicated project for your MLOps workloads. 
 
@@ -129,7 +129,7 @@ The next step would be creating your first project and enabling the specific API
 Remember: Security isn't a one-time setup. Regularly review your settings, monitor billing alerts, and keep your recovery information updated.
 
 
-# Install Terraform (≥ 1.6.0)
+# II. Install Terraform (≥ 1.6.0)
 
 ## Why Terraform?
 
@@ -165,7 +165,7 @@ choco install terraform
 terraform -version
 ```
 
-# Install Google Cloud CLI (gcloud)
+# III. Install Google Cloud CLI (gcloud)
 
 ## Why gcloud CLI?
 
