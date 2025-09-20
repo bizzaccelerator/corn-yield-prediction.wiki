@@ -1,6 +1,6 @@
 - [Welcome!](Home)
 - [0. Pre‐requisites](0_Pre‐requisites)
-- [1. About the data](1_About-the-data)
+- [1. About the data](1_ABOUT-THE-DATA)
 - [2. Infraestructure deployment](1_Instructions-for-infraestructure-deployment)
 - [Usage](Usage)
 - [FAQ](FAQ)
