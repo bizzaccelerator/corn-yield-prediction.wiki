@@ -127,3 +127,41 @@ After completing these steps, you'll have:
 
 The next step would be creating your first project and enabling the specific APIs needed for MLOps work (which we can cover next if you'd like).
 Remember: Security isn't a one-time setup. Regularly review your settings, monitor billing alerts, and keep your recovery information updated.
+
+
+# Install Terraform (≥ 1.6.0)
+
+## Why Terraform?
+
+Terraform is an Infrastructure as Code (IaC) tool.
+We use it because it:
+- Ensures consistent, reproducible deployments of GCP resources.
+- Manages infra in a declarative way (just define, and Terraform ensures the state matches).
+- Allows version control of infrastructure (your *.tf files).
+- Works with modules (our repo has modules for MLflow, Kestra, GCS, etc.).
+
+## How to Install in Windows?
+
+Use Chocolatey (recommended package manager for Windows):
+1. Open PowerShell as Administrator.
+2. Install Chocolatey (if not already installed):
+
+```
+Set-ExecutionPolicy Bypass -Scope Process -Force; `
+[System.Net.ServicePointManager]::SecurityProtocol = `
+[System.Net.ServicePointManager]::SecurityProtocol -bor 3072; `
+iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+```
+
+3. Install Terraform:
+
+```
+choco install terraform
+```
+
+4. Verify the installation:
+
+```
+terraform -version
+```
+
