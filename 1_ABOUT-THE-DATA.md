@@ -16,19 +16,34 @@
 
 ## 3. Schema (Data Dictionary)
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Column Name | Type | Description | Example Value | Notes
--- | -- | -- | -- | --
-farmer_id | Integer | Unique identifier for each farmer | 10123 | Primary key
-planting_date | Date | Date of planting | 2024-04-15 | YYYY-MM-DD
-crop_type | Categorical | Type of crop grown | Corn | Values: Corn, Wheat, Rice
-yield_kg | Float | Harvested yield in kilograms | 254.7 | May contain missing values
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+|   Column Name |   Type      |              Description          | Example Value | Notes       | 
+| ------------- | ----------- | --------------------------------- | ------------- | ----------  | 
+|  farmer_id    | Integer     | Unique identifier for each farmer | 10123         | Primary key | 
+| planting_date | Date        | Date of planting                  | 2024-04-15    | YYYY-MM-DD  | 
+| crop_type     | Categorical | Type of crop grown                | Corn          | Values: Corn, Wheat, Rice |
+| yield_kg      | Float       | Harvested yield in kilograms      | 254.7         | May contain missing values |
 
 
+County: One of the 47 administrative units in Kenya and represents the study county
+Farmer: Anonymized-generated farmer code
+Education: The highest education level attained by a farmer
+Gender:Farmer gender (binary)
+Age bracket:Farmer age bands
+Household size: Number of persons within each sampled household
+Crop: Crop name (corn)
+Acreage: Farm size under corn in acres
+Fertilizer amount: Average amount of fertilizer used per acre in kilograms
+Laborers: Average number of persons providing labor during the corn farming season
+Yield: Average corn harvested per season in kilograms per acre
+Power source: Primary power source for the farm
+Water source: Main water source for corn production
+Main credit source: Anonymized/generated farmer code
+Crop insurance: Whether a farmer insures crop (binary)
+Farm records: Whether a farmer keeps corn production records (binary)
+Main advisory source: Primary medium through which farmer receives agro-advisory
+Extension provider: Primary agro-advisory and extension provider
+Advisory format: Preferred format for receiving agro-advisory
+Advisory language: Preferred language for receiving agro-advisory
+Latitude: Farm latitude
+Longitude: Farm longitude
 
