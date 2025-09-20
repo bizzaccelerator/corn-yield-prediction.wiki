@@ -2,6 +2,10 @@
 
 Set up a GCP account with billing enabled and create a dedicated project for your MLOps workloads. 
 
+```
+This instructions are useful by the time of publishing. 
+```
+
 ## Step 1: Create Your Google Account
 If you don't already have a Google account, you'll need one first:
 
