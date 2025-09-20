@@ -6,4 +6,11 @@
 - **Purpose:** This dataset is used to elaborate a machine learning solution that predict household-level corn yields and support food security decisions for the Mayor’s Office. 
 - **Update Frequency:** None.
 
-This dataset comprises 22 columns and 422 rows, in csv format.
+## 2. Dataset Summary
+
+- Records (rows): 422 rows.
+- Features (columns): 22 columns.
+- Time Coverage: Unknown.
+- Granularity / Unit of Observation: each row represents farmer’s responses to a survey.
+- Format & Size: CSV, 65.65 kB.
+
