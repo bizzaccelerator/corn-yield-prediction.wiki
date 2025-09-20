@@ -1,4 +1,4 @@
-# MLOps Project Prerequisites: Your Setup Checklist
+# 📦 MLOps Project Prerequisites: Your Setup Checklist
 Before diving into your MLOps project, you'll need to complete three essential setup steps. This guide will walk you through each one to ensure you're ready for the journey ahead.
 
 ### What You'll Need to Get Started
