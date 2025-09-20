@@ -2,6 +2,6 @@
 - [0. Pre‐requisites](0_Pre‐requisites)
 - [1. About the data](1_ABOUT-THE-DATA)
 - [2. Infraestructure deployment](1_Instructions-for-infraestructure-deployment)
-- [3. Running the project](3_Instructions for Running the project)
+- [3. Running the project](3_Instructions-for-Running-the-project)
 - [Usage](Usage)
 - [FAQ](FAQ)
