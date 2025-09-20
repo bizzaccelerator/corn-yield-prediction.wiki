@@ -19,18 +19,20 @@
 
 |   Column Name |   Type      |              Description          | Example Value | Notes       | 
 | ------------- | ----------- | --------------------------------- | ------------- | ----------  | 
-| County        | text        | One of the 47 administrative units in Kenya and represents the study county | TAITA TAVETA |  | 
-| farmer        | text        | Anonymized-generated farmer code  | fmr_65        | Primary key | 
+| County        | Text        | One of the 47 administrative units in Kenya and represents the study county | TAITA TAVETA |  | 
+| farmer        | Text        | Anonymized-generated farmer code  | fmr_65        | Primary key | 
+| Education     | Text        | The highest education level attained by a farmer  | Certificate |  | 
+| Gender        | Text        | Farmer gender (binary)            | Male          |             | 
+| Age bracket   | Text        | Farmer age bands                  | 36-45         |             | 
+| Household size| Integer     | Number of persons within each sampled household   | 7         |             | 
+| Crop          | Text        | Crop name (corn)                  | corn          |             | 
 | planting_date | Date        | Date of planting                  | 2024-04-15    | YYYY-MM-DD  | 
 | crop_type     | Categorical | Type of crop grown                | Corn          | Values: Corn, Wheat, Rice |
 | yield_kg      | Float       | Harvested yield in kilograms      | 254.7         | May contain missing values |
 
 
 
-Education: The highest education level attained by a farmer
-Gender:Farmer gender (binary)
-Age bracket:Farmer age bands
-Household size: Number of persons within each sampled household
+
 Crop: Crop name (corn)
 Acreage: Farm size under corn in acres
 Fertilizer amount: Average amount of fertilizer used per acre in kilograms
