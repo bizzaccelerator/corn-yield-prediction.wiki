@@ -4,11 +4,11 @@ Before diving into your MLOps project, you'll need to complete three essential s
 ### What You'll Need to Get Started
 To successfully launch your MLOps project, you must have these three components properly configured:
 
-I. Google Cloud Platform Foundation
+- I. Google Cloud Platform Foundation
 Set up and secure your GCP account with proper project configuration, billing, and security measures.
-II. Terraform Installation
+- II. Terraform Installation
 Install Terraform to manage your cloud infrastructure as code, enabling consistent and reproducible deployments.
-III. Google Cloud CLI Setup
+- III. Google Cloud CLI Setup
 Install and configure the Google Cloud CLI (gcloud) to interact with GCP services directly from your command line.
 
 ### Ready to Begin?
