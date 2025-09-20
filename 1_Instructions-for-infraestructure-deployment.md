@@ -18,13 +18,25 @@ It provisions:
 1. Clone the repo:
 
 ```bash
-git clone https://github.com/<your-org>/mlops-gcp-infra.git
+git clone https://github.com/bizzaccelerator/corn-yield-prediction.git
 cd mlops-gcp-infra/
 ```
 
-2. Initialize Terraform:
+2. Move to infrastructure directory:
+
 ```bash
-terraform init
+cd mlops-gcp-infra/
+```
+
+3. Manually create a bucket for terraform backend storage:
+- Go to [Google Cloud Storage](https://console.cloud.google.com/storage/)
+- Select _create bucket_.
+> - Save the name choosen. Be careful to select the correct region for your bucket.
+- Click on _create_.
+
+4. Initialize Terraform:
+```python
+terraform init  #write the name of the bucket previously created.
 ```
 
 3. Preview the changes:
