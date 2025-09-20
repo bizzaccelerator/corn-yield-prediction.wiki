@@ -5,20 +5,18 @@ Set up a GCP account with billing enabled and create a dedicated project for you
 ### Step 1: Create Your Google Account
 If you don't already have a Google account, you'll need one first:
 
-Visit Google Account Creation: Go to https://accounts.google.com/signup
-Choose Account Type: Select "For personal use" (you can always upgrade later)
-Fill Out Information:
+1. Visit Google Account Creation: Go to https://accounts.google.com/signup
+2. Choose Account Type: Select "For personal use" (you can always upgrade later)
+3. Fill Out Information:
+> - Enter your first and last name
+> - Choose a username (this becomes your email: [username@gmail.com](mailto:username@gmail.com))
+> - Create a strong password (use a mix of letters, numbers, symbols)
+> - Confirm your password
 
-Enter your first and last name
-Choose a username (this becomes your email: [username@gmail.com](mailto:username@gmail.com))
-Create a strong password (use a mix of letters, numbers, symbols)
-Confirm your password
+4. Verify Your Identity: Google will ask for a phone number to send a verification code
+5. Complete Setup: Add recovery email (optional but recommended) and accept terms
 
-
-Verify Your Identity: Google will ask for a phone number to send a verification code
-Complete Setup: Add recovery email (optional but recommended) and accept terms
-
-Pro Tip: Use a dedicated email for professional/cloud work rather than your personal Gmail if you plan to do serious MLOps work.
+> Pro Tip: Use a dedicated email for professional/cloud work rather than your personal Gmail if you plan to do serious MLOps work.
 
 ### Step 2: Sign Up for Google Cloud Platform
 
