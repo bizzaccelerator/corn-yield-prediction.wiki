@@ -16,16 +16,17 @@
 
 ## 3. Schema (Data Dictionary)
 
+
 |   Column Name |   Type      |              Description          | Example Value | Notes       | 
 | ------------- | ----------- | --------------------------------- | ------------- | ----------  | 
-|  farmer_id    | Integer     | Unique identifier for each farmer | 10123         | Primary key | 
+| County        | text        | One of the 47 administrative units in Kenya and represents the study county | TAITA TAVETA |  | 
+| farmer        | text        | Anonymized-generated farmer code  | fmr_65        | Primary key | 
 | planting_date | Date        | Date of planting                  | 2024-04-15    | YYYY-MM-DD  | 
 | crop_type     | Categorical | Type of crop grown                | Corn          | Values: Corn, Wheat, Rice |
 | yield_kg      | Float       | Harvested yield in kilograms      | 254.7         | May contain missing values |
 
 
-County: One of the 47 administrative units in Kenya and represents the study county
-Farmer: Anonymized-generated farmer code
+
 Education: The highest education level attained by a farmer
 Gender:Farmer gender (binary)
 Age bracket:Farmer age bands
