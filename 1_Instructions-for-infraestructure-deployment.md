@@ -82,6 +82,6 @@ gcloud sql connect <instance-name> --user=postgres
 gcloud run services list --region=<region>
 ```
 Then, you should see a list like this:
-![
+![terminal](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/gcloud_run_terminal_response.jpg)
 
 
