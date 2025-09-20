@@ -32,6 +32,10 @@
 | Yield         | Integer     | Average corn harvested per season in kilograms per acre     | 540        | Target variable            | 
 | Power source  | Text        | Primary power source for the farm     | Manual      |             | 
 | Water source  | Text        | Main water source for corn production | Rain        |             | 
+| Main credit source  | Text        | Anonymized/generated farmer code | Credit groups   |             | 
+| Crop insurance  | Boolean        | Whether a farmer insures crop (binary) | No     |             | 
+| Farm records  | Boolean        | Whether a farmer keeps corn production records (binary) | Rain        |             | 
+
 
 
 
@@ -42,9 +46,7 @@
 
 
 
-Water source: Main water source for corn production
-Main credit source: Anonymized/generated farmer code
-Crop insurance: Whether a farmer insures crop (binary)
+
 Farm records: Whether a farmer keeps corn production records (binary)
 Main advisory source: Primary medium through which farmer receives agro-advisory
 Extension provider: Primary agro-advisory and extension provider
