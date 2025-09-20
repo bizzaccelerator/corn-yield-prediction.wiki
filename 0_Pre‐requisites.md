@@ -165,3 +165,26 @@ choco install terraform
 terraform -version
 ```
 
+# Install Google Cloud CLI (gcloud)
+
+## Why gcloud CLI?
+
+The Google Cloud CLI is needed to:
+- Authenticate Terraform and other tools with your GCP account.
+- Manage GCP resources directly from your terminal.
+- Run diagnostic and test commands (e.g., gcloud sql connect, gcloud run services list).
+- Automate project setup, IAM roles, and permissions.
+
+## How to Install gcloud in Windows?
+
+1. Download the installer from Google Cloud SDK Installer
+2. Run the .exe installer → follow the setup wizard.
+3. Restart your PowerShell or CMD.
+4. Verify installation:
+```
+gcloud version
+```
+5. Initialize gcloud: After installation, log in and set your GCP project:
+```
+gcloud auth login     #And follow the instructions
+```
