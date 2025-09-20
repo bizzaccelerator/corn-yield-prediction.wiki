@@ -29,6 +29,12 @@
 | Acreage       | Float       | Farm size under corn in acres     | 0.25          |             | 
 | Fertilizer amount| Integer  | Average amount of fertilizer used per acre in kilograms     | 50          |             | 
 | Laborers      | Integer     | Average number of persons providing labor during the corn farming season     | 3          |             | 
+| Yield         | Integer     | Average corn harvested per season in kilograms per acre     | 540        | Target variable            | 
+| Power source  | Text        | Primary power source for the farm     | Manual      |             | 
+| Water source  | Text        | Main water source for corn production | Rain        |             | 
+
+
+
 | planting_date | Date        | Date of planting                  | 2024-04-15    | YYYY-MM-DD  | 
 | crop_type     | Categorical | Type of crop grown                | Corn          | Values: Corn, Wheat, Rice |
 | yield_kg      | Float       | Harvested yield in kilograms      | 254.7         | May contain missing values |
@@ -36,8 +42,6 @@
 
 
 
-Yield: Average corn harvested per season in kilograms per acre
-Power source: Primary power source for the farm
 Water source: Main water source for corn production
 Main credit source: Anonymized/generated farmer code
 Crop insurance: Whether a farmer insures crop (binary)
