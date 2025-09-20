@@ -10,12 +10,13 @@
 
 - Records (rows): 422 rows.
 - Features (columns): 22 columns.
-- Time Coverage: Unknown.
+- Time Coverage: From 10/24/2022 to 10/28/2022. 
 - Granularity / Unit of Observation: each row represents farmer’s responses to a survey.
 - Format & Size: CSV, 65.65 kB.
 
 ## 3. Schema (Data Dictionary)
 
+The data used is:
 
 |   Column Name |   Type      |              Description          | Example Value | Notes       | 
 | ------------- | ----------- | --------------------------------- | ------------- | ----------  | 
@@ -42,5 +43,21 @@
 | Latitude | Float       | Farm latitude      | -3.46         |      |
 | Longitude| Float       | Farm longitude | 38.35        |       |
 
+## 4. Data Quality Notes
+
+- Missing values: There is no missing data in the dataset.
+- Outliers: Please verify extremely high or extreamly low values in corn yield, Fertilizer amount and Acreage. 
+- Known issues: None.
+- Assumptions: All data was colected through a survey conducted at the household level, using mobile phones and trained enumerators.
+
+## 5. Example Records
+
+Some records in the dataset are:
+
+```
+TAITA   TAVETA,fmr_65,Certificate,Male,36-45,7,corn,2,50,2,300,Manual,Rain,Credit groups,No,Yes,Radio,Private Provider,Phone Calls,Vernacular,-3.46,38.35
+TAITA   TAVETA,fmr_77,Certificate,Male,36-45,7,corn,0.25,50,2,270,Manual,Rain,Credit groups,No,Yes,Radio,County Government,SMS text,Kiswahili,-3.31,38.4
+TAITA   TAVETA,fmr_89,Certificate,Male,36-45,7,corn,3,251,2,270,Manual,Rain,Credit groups,No,Yes,Radio,Private Provider,Phone Calls,Vernacular,-3.41,38.37
+```
 
 
