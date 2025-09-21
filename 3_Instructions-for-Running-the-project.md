@@ -1,4 +1,4 @@
-# Get the project to life: Connecting Your Tools and having them running
+# 🚀 Get the project to life: Connecting Your Tools and having them running
 
 ### Bringing Your MLOps Components Together
 
