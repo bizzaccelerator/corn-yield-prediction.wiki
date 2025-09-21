@@ -62,10 +62,30 @@ The `data_mlops_workflow_modular.yaml` runs the main flow.
 - Running the Training subflow - handles all model types.
 - Running the Deployment subflow - handles comparison, registration, and deployment.
 
+This main workflow is set in kestra as:
 
+![main_workflow_topology](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/topology_main_workflow.png)
 
+The `Training subflow` is recruted by the main workflow to: 
 
+- Set up MLflow experiment tracking integration.
+- Train the model of interest.
+- Implement model validation gates and approval processes.
 
+This training subflow is set in kestra as:
+
+![training_subflow](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/topology_train_subflow.png)
+
+The `Deployment subflow` is recruted by the main workflow to: 
+
+- Create model promotion logic from registry.
+- Configure deployment targets (staging/production).
+- Creation of artifacts.
+- Loading service artifacts into cloud.
+
+This Deployment subflow is set in kestra as:
+
+![deployment_subflow](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/topology_deployment_subflow.png)
 
 
 
