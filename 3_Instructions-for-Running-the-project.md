@@ -1,69 +1,30 @@
-Here you will learn how to run the project 
+# Get the project to life: Connecting Your Tools and having them running
 
-## How to run the project.
+### Bringing Your MLOps Components Together
 
-Follow the steps below to reproduce the project locally or on a remote environment:
+Now that your GCP infrastructure is deployed and tested, it's time to orchestrate your machine learning workflows. This section focuses on configuring and using Kestra as your central workflow orchestrator, seamlessly connecting your experiment tracking, model registry, and monitoring components.
 
-### _1. Prerequisites:_
-Ensure the following are installed on your system:
+### Why This Architecture Works
+This setup leverages the strengths of each platform:
 
-- Git - Download Git
-- Docker - Install Docker
-- (Optional) Python - If you'd like to run the application without Docker.
+- **Kestra on VM:** Provides persistent workflow execution with full control over compute resources and local storage
+- **MLflow on Cloud Run:** Offers serverless scalability for experiment tracking with automatic scaling based on demand
+- **Evidently on Cloud Run:** Delivers responsive monitoring dashboards that scale seamlessly with your model serving load
 
-### _2. Clone the Repository:_
+### The Power of Orchestrated MLOps
+With Kestra orchestrating your workflows, you'll achieve:
 
-- Open a terminal and navigate to the desired folder.
-- Clone the repository:
+- Automated ML Pipelines: From data preprocessing to model deployment
+- Seamless Tool Integration: All components working together harmoniously
+- Reliable Execution: Built-in retry logic and failure handling
+- Audit Trail: Complete visibility into workflow execution history
+- Scalable Operations: Handle multiple experiments and models simultaneously
 
-> git clone https://github.com/bizzaccelerator/corn-yield-prediction.git cd your-repo-name
+## Ready to Orchestrate Your ML Workflows?
 
-### _3. Build the Docker Image:_
-
-- Ensure Docker is running.
-- Build the Docker image:
-
-> docker build -t corn-yield-prediction:latest .
-
-### _4. Run the Application:_
-
-- Start a container:
-
-> docker run -d -p 9696:9696 --name corn-yield-app corn-yield-prediction:latest
-
-### _5. Access the application:_
-
-- Open your web browser and go to: http://localhost:9696
-- Alternatively, test with curl or Postman.
-
-### _6. Testing the application:_
-
-Open and run the file `test.ipynb`to get the corn yield predicted from the application. Please make sure the variable `farmer` is updated as interested.
-
-The variable farmer represents the information collected from surveys transmitted through the HTTP protocol, using JSON, as follows:
-
+To access the available resources you can run the following instruction:
+```bash
+terraform output
 ```
-farmer = {"education": "Certificate",
-        "gender": "Male",
-        "age_bracket": "36-45",
-        "household_size": "7",
-        "acreage": "1.5",
-        "fertilizer_amount": 300,
-        "laborers": "3",
-        "main_credit_source": "Credit groups",
-        "farm_records": "Yes",
-        "main_advisory_source": "Radio",
-        "extension_provider": "County Government",
-        "advisory_format": "SMS text",
-        "advisory_language": "Kiswahili"}
-```
-
-### _7. Stopping and Removing the Container:_
-
-- To stop the container:
-
-> docker stop corn-yield-app
-
-- To remove the container:
-
-> docker rm corn-yield-app
+Then, you will get an output like this from terminal:
+![terminal_outputs]()
