@@ -29,7 +29,7 @@ terraform output
 Then, you will get an output like this from terminal:
 ![terminal_outputs](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/terraform_output.jpg)
 
-## The Heart of Your ML Pipeline: Training and Deployment with Kestra
+## I. The Heart of Your ML Pipeline: Training and Deployment with Kestra
 
 This section covers the essential workflows that transform your ML project from code to production. You'll create Kestra workflows for model training and deployment, then upload the supporting Python scripts that power these operations.
 
@@ -47,5 +47,28 @@ You're about to create the core automation that drives your MLOps pipeline:
 
 ### Step 1: Access Your Kestra Instance
 
+Navigate to your Kestra orchestrator running on the Google VM you deployed earlier or clicking to the _"kestra_url"_ obtained in the ternimal above. The service running should look like this:
+
+![kestra](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/services/kestra.png)
+
+### Create Workflow Definitions
+
+Now, is the time to upload the [workflows](https://github.com/bizzaccelerator/corn-yield-prediction/tree/main/scripts/workflows). Define your ML workflows using Kestra's YAML-based flow definitions as:
+
+The `data_mlops_workflow_modular.yaml` runs the main flow. 
+
+- Configure data source connections. Whether the original dataset from kaggle or the synthetic data from gcs. 
+- Define training job parameters and resource requirements.
+- Running the Training subflow - handles all model types.
+- Running the Deployment subflow - handles comparison, registration, and deployment.
+
+
+
+
+
+
+
+
+ and [python]() files needed to operate the 
 
 
