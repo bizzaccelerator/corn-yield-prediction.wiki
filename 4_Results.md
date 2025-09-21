@@ -1,4 +1,4 @@
-# 📑 MLOps Results & Analytics: Showcasing Your Pipeline Performance
+# 📑 MLOps Results & Analytics: Showcasing Pipeline Performance
 
 After running your Kestra workflows, this section presents the comprehensive results from your automated ML pipeline. Here you'll find evidence of successful model training, deployment, and ongoing monitoring through integrated dashboards and reports.
 
