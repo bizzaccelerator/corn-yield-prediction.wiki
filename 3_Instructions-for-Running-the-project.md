@@ -29,4 +29,23 @@ terraform output
 Then, you will get an output like this from terminal:
 ![terminal_outputs](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/terraform_output.jpg)
 
+## The Heart of Your ML Pipeline: Training and Deployment with Kestra
+
+This section covers the essential workflows that transform your ML project from code to production. You'll create Kestra workflows for model training and deployment, then upload the supporting Python scripts that power these operations.
+
+### Overview: What You'll Build
+You're about to create the core automation that drives your MLOps pipeline:
+
+**Training Workflow**
+
+- **Data ingestion** from your configured sources
+- **Feature engineering** and data preprocessing
+- **Model training** with hyperparameter optimization
+- **Experiment tracking** via MLflow integration
+- Model validation and performance evaluation
+- **Model registration** in MLflow registry
+
+### Step 1: Access Your Kestra Instance
+
+
 
