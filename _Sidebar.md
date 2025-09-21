@@ -3,5 +3,6 @@
 - [1. About the data](1_Data)
 - [2. Infraestructure deployment](2_Infrastructure)
 - [3. Running the project](3_Code)
+- [4. Insights and Results](4_Results)
 - [Usage](Usage)
 - [FAQ](FAQ)
