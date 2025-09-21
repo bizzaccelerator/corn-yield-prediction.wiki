@@ -91,6 +91,17 @@ This Deployment subflow is set in kestra as:
 
 ![deployment_subflow](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/topology_deployment_subflow.png)
 
+The `Monitoring workflow` runs the monitoring flow. This,
+
+- Calls for model already in production.
+- Creates reports in evidently.
+- Compares performance of the system (dataset drift, model drift, etc.)
+- Handles alerts. 
+
+This Monitoring workflow is set in kestra as:
+
+![monitoring_workflow](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/workflow_monitoring_subflow.png)
+
 ### Step 3: Upload Supporting Python Scripts
 
 Load the [Python files](https://github.com/bizzaccelerator/corn-yield-prediction/tree/main/scripts/support_scripts) that contain your actual ML logic and utility functions. 
