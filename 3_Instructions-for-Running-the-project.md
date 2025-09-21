@@ -29,7 +29,7 @@ terraform output
 Then, you will get an output like this from terminal:
 ![terminal_outputs](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/terraform_output.jpg)
 
-## I. The Heart of Your ML Pipeline: Training and Deployment with Kestra
+## I. The Heart of Your ML Pipeline: Training, Deployment and Monitoring flows with Kestra
 
 This section covers the essential workflows that transform your ML project from code to production. You'll create Kestra workflows for model training and deployment, then upload the supporting Python scripts that power these operations.
 
@@ -105,7 +105,6 @@ This Monitoring workflow is set in kestra as:
 ### Step 3: Upload Supporting Python Scripts
 
 Load the [Python files](https://github.com/bizzaccelerator/corn-yield-prediction/tree/main/scripts/support_scripts) that contain your actual ML logic and utility functions. 
-
 
 
 ## What's Next
