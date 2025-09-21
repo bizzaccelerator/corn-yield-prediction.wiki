@@ -41,6 +41,42 @@ Take your time with each step, as a properly deployed foundation will support al
 
 Step-by-step instructions to deploy the complete MLOps infrastructure using Terraform. This includes environment preparation, configuration customization, and deployment execution with verification steps to ensure everything is working correctly.
 
+```
+mlops-gcp-infra /
+|- main.tf
+|- variables.tf
+|- outputs.tf
+|- modules /
+|  |- gcs/
+|  |  |- main.tf
+|  |  |- variables.tf
+|  |  |- outputs.tf
+|  |- mlflow/
+|  |  |- main.tf
+|  |  |- variables.tf
+|  |  |- outputs.tf
+|  |  |- mlflow-server/
+|  |  |  |- cloudbuild.yml
+|  |  |  |- Dockerfile
+|  |  |  |- entrypoint.sh
+|  |  |  |- requirements.txt
+|  |- kestra /
+|  |  |- main.tf
+|  |  |- variables.tf
+|  |  |- outputs.tf
+|  |  |- startup-script.sh
+|  |  |- deploy-kestra-automated.sh
+|  |- monitoring /
+|  |  |- main.tf
+|  |  |- variables.tf
+|  |  |- outputs.tf
+|  |  |- evidently-app /
+|  |  |  |- Dockerfile
+|  |  |  |- cloudbuild.yaml
+|  |  |  |- requirements.txt
+|  |  |  |- .dockerignore
+```
+
 1. Clone the repo:
 
 ```bash
