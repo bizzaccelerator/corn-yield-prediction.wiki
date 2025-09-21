@@ -100,7 +100,7 @@ The `Monitoring workflow` runs the monitoring flow. This,
 
 This Monitoring workflow is set in kestra as:
 
-![monitoring_workflow](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/workflow_monitoring_subflow.png)
+![monitoring_workflow](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/topology_monitoring_subflow.png)
 
 ### Step 3: Upload Supporting Python Scripts
 
