@@ -51,9 +51,13 @@ Navigate to your Kestra orchestrator running on the Google VM you deployed earli
 
 ![kestra](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/services/kestra.png)
 
-### Create Workflow Definitions
+### Step 2: Create Workflow Definitions
 
-Now, is the time to upload the [workflows](https://github.com/bizzaccelerator/corn-yield-prediction/tree/main/scripts/workflows). Define your ML workflows using Kestra's YAML-based flow definitions as:
+Now, is the time to upload the [workflows](https://github.com/bizzaccelerator/corn-yield-prediction/tree/main/scripts/workflows). In order to create the workflows, you should copy and paste individual files using the _create_ button at `flow` section:
+
+![create_workflow_illustration](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/services/workflow_creation.png)
+
+Define your ML workflows using Kestra's YAML-based flow definitions as:
 
 The `data_mlops_workflow_modular.yaml` runs the main flow. 
 
@@ -87,8 +91,16 @@ This Deployment subflow is set in kestra as:
 
 ![deployment_subflow](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/topology_deployment_subflow.png)
 
+### Step 3: Upload Supporting Python Scripts
+
+Load the [Python files](https://github.com/bizzaccelerator/corn-yield-prediction/tree/main/scripts/support_scripts) that contain your actual ML logic and utility functions. 
 
 
- and [python]() files needed to operate the 
 
+## What's Next
+Once your workflows are created and tested, you'll be able to:
 
+- Trigger training jobs automatically based on data updates
+- Deploy models with confidence using automated validation
+- Monitor model performance and trigger retraining when needed
+- Scale your ML operations across multiple models and environments
