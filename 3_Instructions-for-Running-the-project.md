@@ -27,4 +27,6 @@ To access the available resources you can run the following instruction:
 terraform output
 ```
 Then, you will get an output like this from terminal:
-![terminal_outputs]()
+![terminal_outputs](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/terraform_output.jpg)
+
+
