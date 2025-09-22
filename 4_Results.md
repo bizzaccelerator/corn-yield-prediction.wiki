@@ -52,6 +52,8 @@ From this I can check:
 - Resource Usage: CPU, memory, and storage consumption patterns
 - Integration Status: Health checks for MLflow and Evidently connections
 
+_**From the image above we can identify an execution duration of 4 minutes and 53 seconds for the main modular workflow.**_ 
+
 Completed workflows appear this way:
 
 ![completed_flow](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/workflow_modular_successful.png)
