@@ -62,5 +62,20 @@ Completed workflows imply subflow to be completed successfully. The illustration
 
 ![completed_deployment_subflow](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/deployment_subflow.png)
 
+### Step 2: Explore MLflow Experiments
 
+Access your MLflow instance via Cloud Run to analyze:
+
+- Experiment Comparison: Side-by-side model performance metrics
+- Artifact Gallery: Model files, plots, and training visualizations
+- Model Registry: Version control and deployment staging status
+- Run Details: Parameter sweeps and optimization trajectories
+
+Accessing the MLFlow service at _google cloud run_, we appreciate experiment tracking runs like this: 
+
+![experiment_runs](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/experiment_tracking.png)
+
+The model registry is also accessible from this interface as:
+
+![model_registry](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/model_registry.png)
 
