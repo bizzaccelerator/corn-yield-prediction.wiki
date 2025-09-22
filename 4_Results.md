@@ -54,4 +54,4 @@ From this I can check:
 
 Completed workflows appear this way:
 
-![completed_flow]()
+![completed_flow](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/workflow_modular_successful.png)
