@@ -75,6 +75,8 @@ Accessing the MLFlow service at _google cloud run_, we appreciate experiment tra
 
 ![experiment_runs](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/experiment_tracking.png)
 
+At each run; the attributes like model name, dataset used for training and testing, the code source and the amount of time used for training is expopsed.
+
 The model registry is also accessible from this interface as:
 
 ![model_registry](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/model_registry.png)
