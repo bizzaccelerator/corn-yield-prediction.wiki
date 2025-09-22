@@ -51,3 +51,7 @@ From this I can check:
 - Task Details: Individual task performance and error analysis
 - Resource Usage: CPU, memory, and storage consumption patterns
 - Integration Status: Health checks for MLflow and Evidently connections
+
+Completed workflows appear this way:
+
+![completed_flow]()
