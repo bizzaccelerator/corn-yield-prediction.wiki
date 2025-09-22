@@ -38,4 +38,16 @@ Your MLOps pipeline generates insights across three interconnected platforms:
 - Business impact measurements and KPI tracking
 - Comparative analysis against baseline models
 
+## How to Access Your Results
+### Step 1: Review Kestra Dashboard
 
+Navigate to your Kestra web. After running the workflows, the interface looks like this:
+
+![flow_execution](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/workflow_results.png)
+
+From this I can check:
+
+- Execution History: Complete workflow run logs with timing and status. 
+- Task Details: Individual task performance and error analysis
+- Resource Usage: CPU, memory, and storage consumption patterns
+- Integration Status: Health checks for MLflow and Evidently connections
