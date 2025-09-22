@@ -77,6 +77,10 @@ Accessing the MLFlow service at _google cloud run_, we appreciate experiment tra
 
 Attributes like model name, dataset used for training and testing, the code source and the amount of time used for training is expopsed at each run.
 
+Comparing between models is also possible. You can access this functionality by selecting the models and then click in compare. A set of detailed attributes are compared as in this example:
+
+![model_comparison_mlflow](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/model_comparison_mlflow.png)
+
 The model registry is also accessible from this interface as:
 
 ![model_registry](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/model_registry.png)
