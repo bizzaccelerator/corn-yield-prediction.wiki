@@ -120,7 +120,7 @@ At each report, the Statistical tests and visualization of feature changes and L
 
 ![eviently_report_error_distribution](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/evidently_error_distribution.png)
 
-Please review all the report results in service running.
+Please review all the results for reports in service running.
 
 
 
