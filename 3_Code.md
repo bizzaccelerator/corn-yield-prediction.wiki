@@ -45,6 +45,12 @@ You're about to create the core automation that drives your MLOps pipeline:
 - Model validation and performance evaluation
 - **Model registration** in MLflow registry
 
+### Step 0: Set the information 
+
+Before running the workflows, please register the following credentials:
+
+![Secrets](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/kv_store.png)
+
 ### Step 1: Access Your Kestra Instance
 
 Navigate to your Kestra orchestrator running on the Google VM you deployed earlier or clicking to the _"kestra_url"_ obtained in the ternimal above. The service running should look like this:
