@@ -98,3 +98,10 @@ Open your Evidently UI dashboard to review:
 - Target Drift Analysis: Label distribution shifts in production
 - Classification Reports: Detailed confusion matrices and error analysis
 
+By accessing to Evidently UI service running in _google cloud run_ and clicking on the desired project, you can access to the performance dashboard for the data and model monitored. In this interface you will get something like this: 
+
+![evidently_dashboard](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/evidently_general_dashboard.png)
+
+When the option _reports_ is selected, Evidently list all the reports created up to the moment. The graphic interface list them as: 
+
+![evidently_reports](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/evidently_general_reports.png)
