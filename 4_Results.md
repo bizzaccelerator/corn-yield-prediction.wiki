@@ -55,3 +55,8 @@ From this I can check:
 Completed workflows appear this way:
 
 ![completed_flow](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/workflow_modular_successful.png)
+
+Completed workflows imply subflow to be completed successfully. The illustration bellow shows the deployment subflow running as expected:
+
+![completed_deployment_subflow](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/deployment_subflow.png).
+
