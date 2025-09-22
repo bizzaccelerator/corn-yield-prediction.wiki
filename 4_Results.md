@@ -102,6 +102,12 @@ By accessing to Evidently UI service running in _google cloud run_ and clicking 
 
 ![evidently_dashboard](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/evidently_general_dashboard.png)
 
+In addition, I decided to report 3 main metrics for the regression model trained: "RSME", "Mean Absolute Error", and "R² Score" in the dashboard built. At any report created, Evidently monitor the evolution of each metric both graphically and numerically. Diagrams like this are presented:
+
+![metrics_dashboards](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/evidently_dashboard_metrics.png)
+
 When the option _reports_ is selected, Evidently list all the reports created up to the moment. The graphic interface list them as: 
 
 ![evidently_reports](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/evidently_general_reports.png)
+
+At each report, 
