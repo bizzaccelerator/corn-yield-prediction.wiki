@@ -106,7 +106,9 @@ In addition, I decided to report 3 main metrics for the regression model trained
 
 ![metrics_dashboards](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/evidently_dashboard_metrics.png)
 
-When the option _reports_ is selected, Evidently list all the reports created up to the moment. The graphic interface list them as: 
+Synthetic data created with ChatGPT is used to simulate monthly data for the next year. Each point represents the model performance's at every month.
+
+On the other hand, Evidently list all the reports created up to the moment when the option _reports_ is selected. The graphic interface list them as: 
 
 ![evidently_reports](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/evidently_general_reports.png)
 
