@@ -9,3 +9,33 @@ Your MLOps pipeline generates insights across three interconnected platforms:
 - **MLflow Experiments:** Model performance comparisons, hyperparameter optimization results, and artifact management
 - **Evidently Reports:** Data quality assessments, model drift detection, and production monitoring insights
 
+## What Results Are Available
+
+### Kestra Workflow Execution Results
+
+- Execution duration and resource utilization metrics
+- Task-level success rates and failure analysis
+- Deployment success rates and rollback statistics
+- End-to-end pipeline completion times
+
+### MLflow Experiment Tracking Results
+
+- Hyperparameter optimization runs with performance comparisons
+- Model accuracy, precision, recall, and F1-score evolution
+- Model versioning history and promotion workflow
+- A/B testing results between model versions
+- Model lineage and reproducibility documentation
+- Performance benchmarks across different model architectures
+
+### Evidently Monitoring Reports
+
+- Training vs. production data distribution comparisons
+- Feature drift detection and statistical significance tests
+- Data completeness and quality score trends
+- Anomaly detection results and alert triggers
+- Real-time prediction quality metrics
+- Model degradation detection and early warning signals
+- Business impact measurements and KPI tracking
+- Comparative analysis against baseline models
+
+
