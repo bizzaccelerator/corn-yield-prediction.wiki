@@ -112,4 +112,13 @@ On the other hand, Evidently list all the reports created up to the moment when 
 
 ![evidently_reports](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/evidently_general_reports.png)
 
-At each report, 
+At each report, the Statistical tests and visualization of feature changes and Label distribution shifts in production are identified at each report as seen herebelow:
+
+![eviently_report_dataset_drift](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/evidently_dataset_drift.png)
+
+![eviently_report_data_drift](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/evidently_data_drift.png)
+
+![eviently_report_error_distribution](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/evidently_error_distribution.png)
+
+
+
