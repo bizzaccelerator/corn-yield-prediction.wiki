@@ -166,7 +166,7 @@ The performance for a XGBoost Regressor retrained is the following:
 
 After retraining, the model performance has increased significantly. In months following deployment, the MAE decreased from above 30 to bellow 15, the R² rised from 0.93 to 0.95 in average, and the RMSE rose from 50 to bellow 30. This performance represents fulfillment for new behaviour of future data. 
 
-**Exposing the retrained model at this new data, No drift is detected. **
+**Exposing the retrained model at this new data, No drift is detected.**
 
 
 
