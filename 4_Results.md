@@ -120,7 +120,28 @@ Statistical tests and visualization of feature changes and Label distribution sh
 
 ![eviently_report_error_distribution](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/evidently_error_distribution.png)
 
-This are results for a single report. Please review all the results for individual reports in service running.
+Please recall this are results for a single report. Please review all the results for individual reports in service running.
 
 ## II. Key Performance Results
+
+### Training models on base dataset only
+
+The following table compares different regression models trained on the corn yield dataset. 
+Lower RMSE, higher R², faster training time, and smaller model size indicate better performance.  
+
+| Model              |  RMSE ↓ |   R² ↑   |  Training Time (s) ↓ | Model Size (MB) ↓ |
+|--------------------|---------|----------|----------------------|-------------------|
+| Linear Regression  | 42.18   | 0.8950   | 11.4                 | 0.05              |
+| Ridge Regression   | 42.32   | 0.8943   | 7.9                  | 0.06              |
+| Lasso Regression   | 42.85   | 0.8916   | 10.5                 | 0.07              |
+| XGBoost Regressor  | 27.36   | 0.9558   | 38.6                 | 1.8               |
+
+From the table above, no model is clearly better that the others. However, It's worth to say that: 
+
+- **Higher performance model**: **XGBoost** (lowest RMSE, highest R²)  
+- **Fastest to train**: Ridge Regression  
+- **Smallest size**: Linear Regression  
+
+Among the evaluated models, XGBoost Regressor demonstrated the highest predictive performance with the lowest RMSE (27.36) and the highest R² score (0.9558). These results indicate that XGBoost captures complex, non-linear relationships in the data more effectively than the linear, ridge, or lasso regressions. While Linear Regression trains faster and produces a smaller model footprint, its higher error and lower explanatory power make it less reliable for production use where accuracy in yield prediction is critical. Therefore, despite requiring more computational resources and producing a larger model, XGBoost is preferred because the accuracy gains outweigh the trade-offs in speed and size, ensuring more robust and trustworthy predictions for decision-making.
+
 
