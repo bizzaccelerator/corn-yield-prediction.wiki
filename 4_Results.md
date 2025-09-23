@@ -154,3 +154,13 @@ In my monitoring workflow, a predefined email was set go get an alert when signi
 
 ![ML_drift_report](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/monitoring/ML_drift_report.png)
 
+Due to the performance deterioration of this model at month 1, Retraining is executed. The performance for a XGBoost Regressor retrained is the following:
+
+![best_doel_retrained](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/monitoring/best_model_performance_retrained.png)
+
+After retraining, the model performance has increased the 
+
+
+
+
+
