@@ -144,4 +144,8 @@ From the table above, no model is clearly better that the others. However, It's 
 
 Among the evaluated models, XGBoost Regressor demonstrated the highest predictive performance with the lowest RMSE (27.36) and the highest R² score (0.9558). These results indicate that XGBoost captures complex, non-linear relationships in the data more effectively than the linear, ridge, or lasso regressions. While Linear Regression trains faster and produces a smaller model footprint, its higher error and lower explanatory power make it less reliable for production use where accuracy in yield prediction is critical. Therefore, despite requiring more computational resources and producing a larger model, XGBoost is preferred because the accuracy gains outweigh the trade-offs in speed and size, ensuring more robust and trustworthy predictions for decision-making.
 
+The performance of this _best model_ trained on base dataset when applied on next year data is as follows:
 
+![Best_model_performace_base_dataset](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/monitoring/best_model_performance_base_data.png)
+
+From this 
