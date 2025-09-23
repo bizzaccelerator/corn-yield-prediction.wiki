@@ -148,4 +148,9 @@ The performance of this _best model_ trained on base dataset when applied on nex
 
 ![Best_model_performace_base_dataset](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/monitoring/best_model_performance_base_data.png)
 
-From this 
+Although the XGBoost Regressor initially delivered strong performance, its accuracy declined significantly in the months following deployment. Within the first month, the MAE increased from 27.36 to 33, the R² dropped from 0.93 to 0.89, and the RMSE rose from 36 to 51. In the subsequent months, performance deteriorated further, with RMSE exceeding 55, R² falling below 0.88, and MAE surpassing 36. This decline is likely explained by data drift and concept drift: the distribution of input variables shifted after training, and the underlying relationship between features and corn yield changed over time. As a result, the model’s learned patterns from historical data became less representative of current conditions, leading to worse predictive performance.
+
+In my monitoring workflow, a predefined email was set go get an alert when significant performance deterioration is detected. 
+
+![ML_drift_report](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/monitoring/ML_drift_report.png)
+
