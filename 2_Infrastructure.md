@@ -113,9 +113,9 @@ terraform apply -var-file="variables.tfvars" -auto-approve
 
 - GCS bucket for data and model artifacts.
 - Cloud SQL (Postgres) instance for metadata.
-- Cloud Run service – MLflow (mlflow) with Docker image from /modules/mlflow.
-- Cloud Virtual Machine – Kestra (kestra) with automated migration script.
-- Cloud Run service – Evidently UI (evidently-ui) for monitoring dashboards.
+- Cloud Run service – MLflow (mlflow==3.2.0) with Docker image from /modules/mlflow.
+- Cloud Virtual Machine – Kestra (kestra==0.23.9) with automated migration script.
+- Cloud Run service – Evidently UI (evidently==0.7.9) for monitoring dashboards.
 - IAM roles and service accounts for each service.
 
 ### Destruction of resources
