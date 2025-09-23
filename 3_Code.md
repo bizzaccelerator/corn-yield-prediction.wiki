@@ -112,6 +112,17 @@ This Monitoring workflow is set in kestra as:
 
 Load the [Python files](https://github.com/bizzaccelerator/corn-yield-prediction/tree/main/scripts/support_scripts) that contain your actual ML logic and utility functions. 
 
+## II. Experiment tracking and model registry service: MLFLow
+
+Accessing the MLFLow service in google cloud run you will get:
+
+![mlflow_ui](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/services/mlflow.png)
+
+## III. Monitoring service: Evidently UI
+
+Accessing the Evidently service in google cloud run you will get:
+
+![evidently_ui](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/services/evidently.png)
 
 ## What's Next
 Once your workflows are created and tested, you'll be able to:
