@@ -131,10 +131,10 @@ Lower RMSE, higher R², faster training time, and smaller model size indicate be
 
 | Model              |  RMSE ↓ |   R² ↑   |  Training Time (s) ↓ | Model Size (MB) ↓ |
 |--------------------|---------|----------|----------------------|-------------------|
-| Linear Regression  | 42.18   | 0.8950   | 11.4                 | 0.05              |
-| Ridge Regression   | 42.32   | 0.8943   | 7.9                  | 0.06              |
-| Lasso Regression   | 42.85   | 0.8916   | 10.5                 | 0.07              |
-| XGBoost Regressor  | 27.36   | 0.9558   | 38.6                 | 1.8               |
+| Linear Regression  | 42.18   | 0.8950   | 11.4                 | 0.275             |
+| Ridge Regression   | 42.32   | 0.8943   | 7.9                  | 0.482             |
+| Lasso Regression   | 42.85   | 0.8916   | 10.5                 | 0.389             |
+| XGBoost Regressor  | 27.36   | 0.9558   | 38.6                 | 0.761             |
 
 From the table above, no model is clearly better that the others. However, It's worth to say that: 
 
@@ -158,7 +158,7 @@ Due to the performance deterioration of this model at month 1, Retraining is exe
 
 | Model                        |  RMSE ↓ |   R² ↑   |  Training Time (s) ↓ | Model Size (MB) ↓ |
 |------------------------------|---------|----------|----------------------|-------------------|
-| XGBoost Regressor retrained  | 37.44   | 0.9525   | 29.2                 | 1.8               |
+| XGBoost Regressor retrained  | 37.44   | 0.9525   | 29.2                 | 0.785             |
 
 The performance for a XGBoost Regressor retrained is the following:
 
