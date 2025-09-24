@@ -168,5 +168,11 @@ After retraining, the model performance has increased significantly. In months f
 
 **Exposing the retrained model at this new data, No drift is detected.**
 
+## Main Lesson Learned
 
-
+- **Model selection must balance accuracy vs. efficiency:** although XGBoost is slower and larger, its superior predictive power made it the best choice for production.
+- **Models degrade quickly in dynamic environments:** Even high-performing models lose accuracy when exposed to new, evolving data — especially in dynamic domains like agriculture.
+- **Continuous monitoring is essential:** Evidently dashboards and automated alerts detected performance deterioration as early as the first month. Automated alerts (via email) and retraining workflows ensured timely interventions.
+- **Retraining is a key resilience strategy:** Regular retraining on fresh data successfully recovered accuracy and stabilized performance metrics.
+- **Pipeline reliability depends on orchestration + monitoring:** Kestra, MLflow, and Evidently together provide a robust ecosystem for sustainable MLOps in production.
+- **Domain dynamics drive drift:** Variability in farming practices and external variables directly impacts yield predictions, highlighting the need for adaptive ML systems.
