@@ -96,7 +96,6 @@ Open your Evidently UI dashboard to review:
 - Data Drift Reports: Statistical tests and visualization of feature changes
 - Model Quality Reports: Performance degradation detection over time
 - Target Drift Analysis: Label distribution shifts in production
-- Classification Reports: Detailed confusion matrices and error analysis
 
 By accessing to Evidently UI service running in _google cloud run_ and clicking on the desired project, you can access to the performance dashboard for the data and model monitored. In this interface you will get something like this: 
 
@@ -120,7 +119,7 @@ Statistical tests and visualization of feature changes and Label distribution sh
 
 ![eviently_report_error_distribution](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/orchestration/evidently_error_distribution.png)
 
-Please recall this are results for a single report. Please review all the results for individual reports in service running.
+Recall this are results for a single report. Please review all the results for individual reports in Evidently service running.
 
 ## II. Key Performance Results
 
