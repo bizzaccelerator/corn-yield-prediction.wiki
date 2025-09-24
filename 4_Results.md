@@ -154,6 +154,8 @@ In my monitoring workflow, a predefined email was set go get an alert when signi
 
 ![ML_drift_report](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/Images/monitoring/ML_drift_report.png)
 
+### Training model on fresh dataset (current)
+
 Due to the performance deterioration of this model at month 1, Retraining is executed. 
 
 | Model                        |  RMSE ↓ |   R² ↑   |  Training Time (s) ↓ | Model Size (MB) ↓ |
