@@ -168,7 +168,7 @@ After retraining, the model performance has increased significantly. In months f
 
 **Exposing the retrained model at this new data, No drift is detected.**
 
-## Main Lesson Learned
+## III. Main Lesson Learned
 
 - **Model selection must balance accuracy vs. efficiency:** although XGBoost is slower and larger, its superior predictive power made it the best choice for production.
 - **Models degrade quickly in dynamic environments:** Even high-performing models lose accuracy when exposed to new, evolving data — especially in dynamic domains like agriculture.
