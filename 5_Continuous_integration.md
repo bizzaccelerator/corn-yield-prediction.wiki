@@ -90,3 +90,142 @@ Our CI pipeline consists of several specialized jobs:
 
 In your repository root, create the GitHub Actions directory:
 
+```bash
+mkdir -p .github/workflows
+```
+### Step 2: Add the CI Workflow File
+
+Create `.github/workflows/ci.yml` with the complete CI workflow configuration. The workflow includes:
+
+- Automated code formatting and linting
+- Multi-version Python testing
+- Docker container build testing
+- Security and dependency scanning
+
+### Step 3: Add Configuration Files
+
+Create the following configuration files in your repository root:
+
+`.pre-commit-config.yaml`
+
+Configures pre-commit hooks for local development:
+
+```yaml
+repos:
+  - repo: https://github.com/psf/black
+    rev: 23.7.0
+    hooks:
+      - id: black
+        language_version: python3
+  # ... (additional hooks)
+```
+
+`pyproject.toml`
+
+Configuration for Black, isort, and pytest:
+
+```toml
+[tool.black]
+line-length = 88
+target-version = ['py38', 'py39', 'py310']
+
+[tool.isort]
+profile = "black"
+multi_line_output = 3
+line_length = 88
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-v", "--cov=.", "--cov-report=xml"]
+```
+
+`.flake8`
+
+Linting configuration compatible with Black:
+
+```ini
+[flake8]
+max-line-length = 88
+extend-ignore = E203, W503, E501
+exclude = .git, __pycache__, .venv, build, dist
+max-complexity = 10
+```
+
+`requirements-dev.txt`
+
+Development dependencies:
+
+```txt
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=23.0.0
+isort>=5.12.0
+flake8>=6.0.0
+mypy>=1.0.0
+bandit>=1.7.0
+safety>=2.3.0
+pre-commit>=3.0.0
+# ... (additional dependencies)
+```
+
+### Step 4: Install Development Dependencies
+
+Install the required development tools:
+
+```bash
+pip install -r requirements-dev.txt
+```
+
+### Step 5: Set Up Pre-commit Hooks (Optional but Recommended)
+
+Initialize pre-commit hooks for local development:
+
+```bash
+pre-commit install
+```
+
+Test the hooks on all files:
+```bash
+pre-commit run --all-files
+```
+
+### Step 6: Create Test Directory Structure
+
+Set up your testing infrastructure:
+
+```bash
+mkdir -p tests
+touch tests/__init__.py
+```
+
+Create basic test files:
+```
+# Example test structure
+tests/
+├── __init__.py
+└── conftest.py  # pytest configuration and fixtures
+```
+
+### Step 7: Configure GitHub Repository Settings
+
+- Enable Actions
+
+> 1. Go to your repository on GitHub
+> 2. Navigate to Settings → Actions → General
+> 3. Ensure "Allow all actions and reusable workflows" is selected
+
+- Branch Protection Rules (Recommended)
+
+> 1. Go to Settings → Branches
+> 2. Click Add rule
+> 3. Configure:
+> - Branch name pattern: main
+> - Require status checks to pass before merging
+> - Require branches to be up to date before merging
+> - Select your CI workflow checks
+
+### Step 9: First Commit and Test
+
+1. Add all files to git:
+
+
