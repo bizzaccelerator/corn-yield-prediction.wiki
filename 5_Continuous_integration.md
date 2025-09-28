@@ -2,7 +2,7 @@
 ### Overview
 This repository uses GitHub Actions to implement a comprehensive Continuous Integration (CI) pipeline specifically designed for Machine Learning Operations (MLOps). The CI pipeline automatically runs quality checks, tests, and validations on every code push and pull request to ensure code reliability, maintainability, and security.
 
-### Why Use This CI Workflow?
+## Why Use This CI Workflow?
 
 The Problem Without CI is you project can present:
 
@@ -13,7 +13,7 @@ The Problem Without CI is you project can present:
 - Data Pipeline Failures: Broken data schemas or model compatibility issues
 - Collaboration Friction: Code reviews focus on formatting instead of logic
 
-### The Solution: Automated CI Pipeline
+## The Solution: Automated CI Pipeline
 
 Our CI workflow addresses these challenges by automating quality assurance processes, ensuring every code change meets our standards before being merged into the main branch.
 
