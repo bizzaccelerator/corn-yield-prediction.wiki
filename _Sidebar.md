@@ -4,5 +4,6 @@
 - [2. Infraestructure deployment](2_Infrastructure)
 - [3. Running the project](3_Code)
 - [4. Results and Analytics](4_Results)
+- [5. Continuous Integration](5)
 - [Usage](Usage)
 - [FAQ](FAQ)
