@@ -68,18 +68,12 @@ Our CI pipeline consists of several specialized jobs:
 - Coverage Reports: Track test coverage with detailed reports
 - Parallel Execution: Faster test runs with pytest-xdist
 
-### 3. ML-Specific Validation
-
-- Data Schema Validation: Ensure data files meet expected formats
-- Model Smoke Tests: Basic model loading and prediction checks
-- Notebook Execution: Validate Jupyter notebooks run without errors
-
-### 4. Container & Deployment Checks
+### 3. Container & Deployment Checks
 
 - Docker Build Testing: Ensure containers build successfully
 - Dependency Analysis: Check for outdated packages and vulnerabilities
 
-### 5. Development Workflow Enhancement
+### 4. Development Workflow Enhancement
 
 - Pre-commit Hooks: Local validation before commits
 - Automated File Cleanup: Trailing whitespace, file endings, etc.
