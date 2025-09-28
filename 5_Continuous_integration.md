@@ -50,3 +50,43 @@ Our CI workflow addresses these challenges by automating quality assurance proce
 **Container Compatibility:** Docker builds verified before deployment
 
 ## Workflow Components
+
+Our CI pipeline consists of several specialized jobs:
+
+### 1. Code Quality & Formatting
+
+- Black: Automatic code formatting
+- isort: Import statement organization
+- flake8: Style guide enforcement and error detection
+- mypy: Static type checking
+- bandit: Security vulnerability scanning
+- safety: Dependency vulnerability checks
+
+### 2. Comprehensive Testing
+
+- Multi-Python Testing: Python 3.8, 3.9, and 3.10
+- Coverage Reports: Track test coverage with detailed reports
+- Parallel Execution: Faster test runs with pytest-xdist
+
+### 3. ML-Specific Validation
+
+- Data Schema Validation: Ensure data files meet expected formats
+- Model Smoke Tests: Basic model loading and prediction checks
+- Notebook Execution: Validate Jupyter notebooks run without errors
+
+### 4. Container & Deployment Checks
+
+- Docker Build Testing: Ensure containers build successfully
+- Dependency Analysis: Check for outdated packages and vulnerabilities
+
+### 5. Development Workflow Enhancement
+
+- Pre-commit Hooks: Local validation before commits
+- Automated File Cleanup: Trailing whitespace, file endings, etc.
+
+## Implementation Instructions
+
+### Step 1: Create Directory Structure
+
+In your repository root, create the GitHub Actions directory:
+
