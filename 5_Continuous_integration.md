@@ -233,7 +233,7 @@ git commit -m "Add CI/CD pipeline with comprehensive quality checks"
 
 3. Push to trigger CI:
 
-````bash
+```bash
 git push origin main
 ```
 
