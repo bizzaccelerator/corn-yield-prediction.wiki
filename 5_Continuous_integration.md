@@ -228,4 +228,21 @@ tests/
 
 1. Add all files to git:
 
+```bash
+git add .github/ .pre-commit-config.yaml pyproject.toml .flake8 requirements-dev.txt
+```
+2. Commit changes:
 
+```bash
+git commit -m "Add CI/CD pipeline with comprehensive quality checks"
+```
+
+3. Push to trigger CI:
+
+````bash
+git push origin main
+```
+
+4. Monitor the workflow:
+- Go to the Actions tab in your GitHub repository
+- Watch your workflow run and address any failures
