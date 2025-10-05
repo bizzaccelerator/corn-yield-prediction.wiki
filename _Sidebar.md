@@ -5,5 +5,4 @@
 - [3. Running the project](3_Code)
 - [4. Results and Analytics](4_Results)
 - [5. Continuous Integration](5_Continuous_integration)
-- [Usage](Usage)
 - [FAQ](FAQ)
