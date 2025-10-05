@@ -1,4 +1,4 @@
-#❓Frequently Asked Questions (FAQ)
+# ❓Frequently Asked Questions (FAQ)
 
 This section gathers the most common questions from users and collaborators who are getting started with this MLOps project. It aims to clarify concepts, guide troubleshooting, and provide context for the overall workflow applied to real project. 
 
