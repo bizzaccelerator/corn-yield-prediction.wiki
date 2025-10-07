@@ -44,3 +44,5 @@ Open the URL in your browser to verify your service is online.
 To test the model, The usage of the [test](https://github.com/bizzaccelerator/corn-yield-prediction/blob/main/test.ipynb) python notebook provided. 
 
 > NOTE: Please adjust the `url` in the test.ipynb provided.
+
+The last model deployed during this project is available at ``
