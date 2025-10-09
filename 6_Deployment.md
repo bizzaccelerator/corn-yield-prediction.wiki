@@ -24,7 +24,7 @@ gcloud run deploy <SERVICE_NAME> \
   --platform=managed \
   --allow-unauthenticated \
   --memory=512Mi \
-  --port=8080
+  --port=9696
 ```
 
 ### Step 3: Access the Service
@@ -45,4 +45,4 @@ To test the model, The usage of the [test](https://github.com/bizzaccelerator/co
 
 > NOTE: Please adjust the `url` in the test.ipynb provided.
 
-The last model deployed during this project is available at ``
+The last model deployed during this project is available at `url ='https://corn-predictor-service-453290981886.us-central1.run.app/predict'`
